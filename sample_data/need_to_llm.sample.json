@@ -1,0 +1,26 @@
+[
+  {
+    "case_qc_id": "sample_001",
+    "case_qc_type": "ChatOnly",
+    "conv_id": "conv_sample_001",
+    "user_name": "ANON_CUSTOMER",
+    "user_phone": "********90",
+    "agent_name": "ANON_AGENT",
+    "BU": "Retail",
+    "sản_phẩm_quan_tâm": "Smartphone model A",
+    "dịch_vụ_KH_quan_tâm": "Product consultation",
+    "lý_do_kh_từ_chối": "Price concern",
+    "transcripts_raw_full": "[USER] Is this model available? [ASSISTANT] Yes, it is available. The price is 10,000,000 VND. [USER] That is higher than I expected.",
+    "ai_transcript": "[ASSISTANT] Yes, it is available. The price is 10,000,000 VND.",
+    "human_transcript": "",
+    "ai_message_count": 1,
+    "human_message_count": 0,
+    "user_message_count": 2,
+    "ai_agent_workload": "100%",
+    "human_workload": "0%",
+    "is_there_call": false,
+    "call_url_record": "",
+    "call_duration": "",
+    "call_time": ""
+  }
+]

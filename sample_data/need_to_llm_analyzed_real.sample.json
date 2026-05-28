@@ -1,0 +1,42 @@
+[
+  {
+    "case_qc_id": "sample_001",
+    "LLM Analysis Phase 1": {
+      "Phase 1 Recap": "The agent answered availability and price but did not explore budget, preferred variant, or purchase intent.",
+      "Phase 1: Score": 75,
+      "Tỷ trọng AI phase 1": "100%",
+      "Phase 1: AI Score": 75,
+      "Phase 1: Human Score": null,
+      "Phase 1: Error Tag": "NEEDS_CLARIFICATION"
+    },
+    "LLM Analysis Phase 2": {
+      "Phase 2 Recap": "The agent did not handle the price objection or offer alternatives.",
+      "Phase 2: Score": 55,
+      "Tỷ trọng AI phase 1_2": "100%",
+      "Phase 2: AI Score": 55,
+      "Phase 2: Human Score": null,
+      "Phase 2: Error Tag": "OBJECTION_NOT_HANDLED"
+    },
+    "LLM Analysis Phase 3": {
+      "Phase 3 Recap": "No clear next step was proposed.",
+      "Phase 3: Score": 40,
+      "Tỷ trọng AI phase 1_3": "100%",
+      "Phase 3: AI Score": 40,
+      "Phase 3: Human Score": null,
+      "Phase 3: Error Tag": "NO_CTA"
+    },
+    "LLM Analysis Phase 4": {
+      "GẮN TAG SAI?": "NO",
+      "Tag đúng *": "",
+      "Recap phase 4": "The customer's final barrier is price, matching the input rejection reason."
+    },
+    "AI_AGENT_QC_TECHNICAL": {
+      "Agent Name": "ANON_AGENT",
+      "Recap việc sử dụng Skill và Tools của AI Agent": "No tool use was present in the sample transcript.",
+      "Error_Tag_Ai_Agent": "None"
+    },
+    "Agent_QC_Overview": {
+      "comment_suggestion": "Improve by asking budget range, offering comparable alternatives, and ending with a clear CTA."
+    }
+  }
+]

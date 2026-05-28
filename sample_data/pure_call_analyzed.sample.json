@@ -1,0 +1,17 @@
+[
+  {
+    "case_qc_id": "sample_call_001",
+    "case_qc_type": "PureCall",
+    "conv_id": "conv_sample_call_001",
+    "user_name": "ANON_CUSTOMER",
+    "user_phone": "********11",
+    "agent_name": "ANON_AGENT",
+    "BU": "Retail",
+    "call_url_record": "https://example.invalid/recording/sample_call_001",
+    "call_duration": 180,
+    "call_time": "2026-05-20T10:00:00",
+    "Agent_QC_Overview": {
+      "comment_suggestion": "Pure call case requires manual or call-transcript review."
+    }
+  }
+]
